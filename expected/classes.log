@@ -1,0 +1,8 @@
+group elements ab, ac, bde verified. cross weights zero
+71119 patterns [(0, 1, -1, 1), (1, 0, -1, -1), (27, 54, 1, 1), (54, 27, 1, 1), (80, 80, 1, -1)] first nontrivial square divisor (14364, 6291, 1, 1)
+97685839 no non-square exception through 150000
+at first 71119 0
+at first 97685839 6172432322495518
+direct 71119 88 common squares, exceptions [(14364, 6291, 1, 1)]
+direct 97685839 88 common squares, exceptions []
+PASS

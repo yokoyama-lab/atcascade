@@ -1,0 +1,7 @@
+48 primes verified
+(Counter({'extended': 8578, 'basic': 129}), 8133)
+mutation rejected (11, -1, 2047)
+minimum 122 at 5 extended and one plus, any length and k<=65
+minimum 21 at 5 extended and one plus, any length and k<=65
+minimum 614 at 5 extended and one plus, any length and k<=65
+PASS

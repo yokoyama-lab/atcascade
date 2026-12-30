@@ -1,0 +1,7 @@
+'ATCascade.short89' does not depend on any axioms
+'ATCascade.short337' does not depend on any axioms
+'ATCascade.short1361' does not depend on any axioms
+'ATCascade.prefixes1361' does not depend on any axioms
+'ATCascade.lower89' depends on axioms: [propext, Quot.sound]
+'ATCascade.lower337' depends on axioms: [propext, Quot.sound]
+'ATCascade.Split.forget' does not depend on any axioms

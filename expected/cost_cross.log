@@ -1,0 +1,3 @@
+distinct basic 128 extended 8133 union 8133 min/max -2 2
+at 66 the same weights fail on 73786976286248271871 score -4 bad values 1
+PASS

@@ -1,0 +1,9 @@
+target 89 M 2047 #smaller 173 divisible []
+OK minimum k 11 minimum peak 2047 peak bits 11 valid permutations 1 optimal permutations 1
+target 337 M 16513 #smaller 317 divisible []
+OK minimum k 14 minimum peak 16513 peak bits 15 valid permutations 1 optimal permutations 1
+target 1361 M 140737354137601 #smaller 4045 divisible [33555455, 134217737, 17179803647, 8796093022719, 17592152489983, 70368744177669]
+OK minimum k 47 minimum peak 140737354137601 peak bits 47 valid permutations 64 optimal permutations 10
+target 1361 M 140737354137601 #smaller 4045 divisible [33555455, 134217737, 17179803647, 8796093022719, 17592152489983, 70368744177669]
+OK minimum k 47 minimum peak 140737354137601 peak bits 47 valid permutations 64 optimal permutations 10
+PASS

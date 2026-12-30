@@ -1,0 +1,11 @@
+primitive orders: Q/1361 = 90396015786239865099728259417907208413654347988007138426540157314988809921 coprime to 1361; all primes in Q have order 680
+digits 1 prefixes 20 max H 23138 bound bits 15
+digits 2 prefixes 134 max H 1326976 bound bits 21
+digits 3 prefixes 1330 max H 10537385986 bound bits 34
+digits 4 prefixes 13862 max H 345215309971456 bound bits 49
+H after next digit at most 90496467432467070976 bits 67
+extended 1 stages 17 digits 18 k strictly below 274432
+extended 2 stages 14 digits 16 k strictly below 68608
+extended 3 stages 11 digits 14 k strictly below 17152
+extended 4 stages 8 digits 12 k strictly below 4288
+PASS
