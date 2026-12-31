@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these verification materials, please cite them as below."
+type: software
+title: "atcascade: verification materials for Five Constants in Garbage-Free Reversible Multiplication by Axelsen–Thomsen Cascades"
+authors:
+  - family-names: Yokoyama
+    given-names: Tetsuo
+    affiliation: Nanzan University
+license: MIT
+repository-code: "https://github.com/yokoyama-lab/atcascade"
+keywords:
+  - reversible computation
+  - constant multiplication
+  - garbage-free circuit
+  - Lean 4
+  - formal proof
+abstract: >-
+  Lean 4 proofs, search programs, integer certificates, and checkers for
+  multiplication by 89, 337, 1361, 2593, and 5009 with cascades of
+  Axelsen–Thomsen constant multipliers and their inverses.
