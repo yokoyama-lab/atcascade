@@ -22,7 +22,7 @@ Each command runs in a fresh temporary directory. A failed check exits with a no
 | Command | What to expect |
 |---|---|
 | `python3 verify.py records` | File digests and the coverage of the 29 recorded splits |
-| `python3 verify.py lean` | Counted witnesses, intermediate values, two lower bounds and a rejected 65 to 66 substitution |
+| `python3 verify.py lean` | Counted witnesses, intermediate values, two lower bounds, a rejected 65 to 66 substitution and the worked examples |
 | `python3 verify.py certificates` | Four verified integer certificates, rejection of a doubled nonzero weight and the six-prime checks |
 | `python3 verify.py depth` | Recompute all 15 splits for 1361 at four to six slots, including empty slots, and compare candidate bytes and exact tails |
 | `python3 verify.py seven` | Verify the certificates first, then recompute all 14 seven-slot splits for 2593 and 5009 |
@@ -37,6 +37,7 @@ The two searches visit billions of states. Allow substantially more time for the
 * **Section 7.** [peak.py](checks/peak.py) checks peak coefficients and stage orders. [cost65.py](checks/cost65.py) and [cost_cross.py](checks/cost_cross.py) check the interior bit-slice cost certificate for 1361 through exponent 65. A weight fails at 66, which leaves optimality at larger exponents undecided by that certificate. [cost_bound.py](checks/cost_bound.py) derives necessary conditions only.
 * **Section 8.** [check.py](certificates/check.py) and [proofcheck.cpp](certificates/proofcheck.cpp) check the supplied integer weights independently of certificate generation. [seven.cpp](search/seven.cpp) uses the exclusion through exponent 640 and retains every zero residue modulo 2 to the power 128. All 14 frontiers are empty. The seven-slot code shares its design with the earlier search.
 * **Section 9.** [classes.py](certificates/classes.py) checks the restricted six-prime relations and the valuation calculations.
+* **Worked examples.** [Examples.lean](lean/Examples.lean) checks the arithmetic of the 14 worked examples in Sections 2, 3 and 5 to 10. It also proves, for any number of stages, that 9 and 15 alone, or 7, 15 and 105 alone, cannot realize 5. Conclusions that rest on the theorem of Rotenberg et al. or on Theorem 6 are not formalized there.
 
 The [split table](expected/search.tsv) records the target, slot count, numerator size, lower threshold for a large exponent, visits, maximum observed nonzero-residue valuation, number of candidates and the result of exact continuation. Threshold 0 means no exponent cutoff. A dash means no separate exact check was needed. The proof that the cases cover the problem is in the paper.
 
